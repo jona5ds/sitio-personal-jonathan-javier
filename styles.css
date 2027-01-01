@@ -83,6 +83,16 @@ h1 {
   font-weight: 700;
 }
 
+.credit {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid #e5e5e5;
+  color: #737373;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
 @media (max-width: 620px) {
   .card {
     grid-template-columns: 1fr;
